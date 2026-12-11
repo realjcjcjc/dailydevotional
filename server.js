@@ -12,11 +12,6 @@ async function startServer() {
 }
 
 const path = require("path");
-require("dotenv").config({
-   path: path.resolve(__dirname, ".env"),
-   quiet: true
-});
-
 const express = require("express");
 const bodyParser = require("body-parser");
 const mongoose = require("mongoose");
