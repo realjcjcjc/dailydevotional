@@ -4,4 +4,4 @@
 <p><strong>YouTube Video Link:</strong> <a href="https://www.youtube.com/MyAmazingAPP">https://www.youtube.com/MyAmazingAPP</a></p>
 <p><strong>API:</strong> Bible API <a href="https://bible.helloao.org/docs/">https://bible.helloao.org/docs/</a></p>
 <p><strong>Contact Email:</strong> jceh.hontiveros@gmail.com</p>
-<p><strong>Deployed App Link:</strong> <a href="https://dailydevotional.onrender.com">https://notreal.what.terpNel/myApp</a></p>
+<p><strong>Deployed App Link:</strong> <a href="https://dailydevotional.onrender.com">https://dailydevotional.onrender.com</a></p>
